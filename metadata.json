@@ -1,0 +1,5 @@
+{
+  "name": "Lexicon AI - 智能背单词",
+  "description": "一款基于记忆曲线和Gemini AI的智能背单词应用。支持自定义词库、AI自动生成释义、遗忘曲线复习提醒及可视化进度追踪。",
+  "requestFramePermissions": []
+}
